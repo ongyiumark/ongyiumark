@@ -1,6 +1,6 @@
 # Mark Kevin A. Ong Yiu
 
-I am an AI & Data Science Manager with a background in applied mathematics and full-stack engineering. I design and build data pipelines, forecasting models, and internal web applications from scratch—taking projects from initial data modeling all the way to production.
+I am an AI & Automation Lead and Data Scientist with a background in applied mathematics and full-stack engineering. I design and build data pipelines, forecasting models, and internal web applications from scratch—taking projects from initial data modeling all the way to production.
 
 ## 🛠️ Core Engineering Stack
 
